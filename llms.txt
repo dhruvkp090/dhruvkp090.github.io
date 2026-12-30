@@ -151,20 +151,20 @@ October 2023 - 2024, Glasgow, United Kingdom
 ### [MSc in Data Science, University of Glasgow](https://www.gla.ac.uk/)
 
 2022 - 2023
-- Courseworks include Natural Language Procession, Big Data, Machine Learning and AI, Data Visualization, Deep Learning, etc.
-- Actively engaged as the Social Media Manager of the Indian National Students Association, fostering a diverse and inclusive campus community.
-- Dissertation Topic: Extracting the genotype of Bio-Samples from public bioinformatics database with biomedical named entity recognition
+- Studied natural language processing, machine learning, deep learning, big data and data visualisation.
+- Ran social media for the Indian National Students Association at the university.
+- Dissertation: extracting the genotype of bio-samples from public bioinformatics databases, using language models that pick out biomedical terms in text (named entity recognition).
 
 ### [B.Tech. in Computer Science Engineering, GITAM University, Hyderabad](https://www.gitam.edu/)
 
 2017 - 2021
-- I have studied basic software engineering subjects like DS, Algorithms, DBMS, OS, AI etc.
-- Core member of Innovation Center (A technical student body) for 2 years.
-- Organized various events and participated in various coding competitions.
+- Studied data structures, algorithms, databases, operating systems and AI.
+- Core member of the Innovation Center, a technical student group, for 2 years.
+- Organised student events and took part in coding competitions.
 
 ## Contact
 
-Have a product to build, or a project that needs someone to run it? Email me at dhruvk090@gmail.com or connect with me on LinkedIn.
+Have a product to build, or a project that needs someone to run it? Email me at dhruvk090@gmail.com or connect with me on LinkedIn. I'm based in Glasgow, Scotland.
 - [LinkedIn](https://www.linkedin.com/in/dhruvkumarpatwari/)
 - [Gmail](mailto:dhruvk090@gmail.com)
 - [Github](https://github.com/dhruvkp090)
