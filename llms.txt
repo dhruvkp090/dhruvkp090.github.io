@@ -136,13 +136,13 @@ February 2021 - August 2022, Hyderabad, India
 
 ### [Data Engineer, Scottish Curling](https://www.scottishcurling.org/)
 
-Started February 2024, Glasgow, UK
+2024, Glasgow, UK
 - Worked with the CEO to build an executive dashboard in Looker Studio, with automated data pipelines in Python.
 
 ### [Coding Tutor, Code Cadets](https://www.codecadets.co.uk/)
 
-Oct 2023 - Present, Glasgow, United Kingdom
-- Tutoring kids aged 7 - 14 how to code in Scratch, HTML and Python.
+October 2023 - 2024, Glasgow, United Kingdom
+- Taught kids aged 7 to 14 how to code in Scratch, HTML and Python.
 
 ## Education
 

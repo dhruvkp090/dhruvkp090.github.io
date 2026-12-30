@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/static/css/main.0f61ddbd.chunk.css",
-    "main.js": "/static/js/main.4c939f2e.chunk.js",
-    "main.js.map": "/static/js/main.4c939f2e.chunk.js.map",
+    "main.js": "/static/js/main.1b49826d.chunk.js",
+    "main.js.map": "/static/js/main.1b49826d.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.0403a33d.js",
     "runtime-main.js.map": "/static/js/runtime-main.0403a33d.js.map",
     "static/js/2.ccf22788.chunk.js": "/static/js/2.ccf22788.chunk.js",
     "static/js/2.ccf22788.chunk.js.map": "/static/js/2.ccf22788.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.81c9950f70d3396597792cf1abc7fa7a.js": "/precache-manifest.81c9950f70d3396597792cf1abc7fa7a.js",
+    "precache-manifest.81faf55361b03ff6a7edba003b28eebc.js": "/precache-manifest.81faf55361b03ff6a7edba003b28eebc.js",
     "service-worker.js": "/service-worker.js",
     "static/css/main.0f61ddbd.chunk.css.map": "/static/css/main.0f61ddbd.chunk.css.map",
     "static/media/5ebbfdf1d49d55c15100f1cb_zemoso_logo256.png": "/static/media/5ebbfdf1d49d55c15100f1cb_zemoso_logo256.636379bd.png",
@@ -64,6 +64,6 @@
     "static/js/runtime-main.0403a33d.js",
     "static/js/2.ccf22788.chunk.js",
     "static/css/main.0f61ddbd.chunk.css",
-    "static/js/main.4c939f2e.chunk.js"
+    "static/js/main.1b49826d.chunk.js"
   ]
 }
