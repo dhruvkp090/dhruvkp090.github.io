@@ -1,19 +1,19 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "e89413c8d21a6043c9653029aaf2b2f0",
+    "revision": "0baa2e46684a38fd9c10eda9fa02eeb4",
     "url": "/index.html"
   },
   {
-    "revision": "b5e96362b11bae424266",
-    "url": "/static/css/main.17d399db.chunk.css"
+    "revision": "0cdf27cc6650756b7438",
+    "url": "/static/css/main.0f61ddbd.chunk.css"
   },
   {
-    "revision": "98bba0be90eb7fffa47f",
-    "url": "/static/js/2.d95a7c04.chunk.js"
+    "revision": "5e3aabb578909d13e02c",
+    "url": "/static/js/2.ccf22788.chunk.js"
   },
   {
-    "revision": "b5e96362b11bae424266",
-    "url": "/static/js/main.c09581ed.chunk.js"
+    "revision": "0cdf27cc6650756b7438",
+    "url": "/static/js/main.4c939f2e.chunk.js"
   },
   {
     "revision": "6138eaf4a6c67cbf898e",
@@ -74,6 +74,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "dcd6dee2bd7458a4a576dc131506fd83",
     "url": "/static/media/animated_logo.dcd6dee2.svg"
+  },
+  {
+    "revision": "586d9528160205ffb4ff5690103a3659",
+    "url": "/static/media/bendit_logo.586d9528.jpeg"
   },
   {
     "revision": "ff1ffa07b59debeace1fe1b291ea48dc",
@@ -206,6 +210,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "a6addc3fb6605480614b992ede8cd434",
     "url": "/static/media/googleAssistant.a6addc3f.svg"
+  },
+  {
+    "revision": "0bbebb3452ee4aa96b20b18a9eb93147",
+    "url": "/static/media/headshot.0bbebb34.webp"
   },
   {
     "revision": "d3fccbe1db76b96f4f320d9c0f7da30c",

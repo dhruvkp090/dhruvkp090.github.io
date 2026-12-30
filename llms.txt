@@ -1,0 +1,178 @@
+# Dhruv Kumar Patwari
+
+> Dhruv Kumar Patwari is a technical project manager and full-stack engineer in Glasgow who has delivered 20+ client products, from first call to launch.
+
+## What I Do
+
+### Project Management & Clients
+- Client relationships: I run the calls, gather and refine requirements, and keep clients updated through to launch.
+- Planning: I map user journeys, estimate the work and break it into milestones and tasks.
+- Teams: I lead 2 to 6 developers. I hire, onboard and mentor them, and review their pull requests.
+
+Trello, GitHub, Notion, Slack, Zoom
+
+### Web & Mobile Apps
+- Full builds: I design the architecture and build for web, iOS and Android.
+- Releases: I own App Store and Google Play launches and over-the-air updates.
+- Payments and security: I've added payments to 3 client products and led the fixes for 2 outside penetration tests.
+
+React Native, Expo, TypeScript, Supabase, Firebase, AWS, Stripe
+
+### AI & Data
+- LLM products: I built the BobbAI chatbot, which guides users through questions and returns structured answers.
+- Search over your own data: I've built 2 retrieval-augmented generation (RAG) systems on PostgreSQL.
+- Data science: MSc from the University of Glasgow, with a dissertation on language models for biology.
+
+Python, OpenAI, PostgreSQL, PyTorch
+
+## Client Projects
+
+### [yattle](https://loopsio.com/case-studies/yattle)
+
+Loopsio: 100k installs
+
+A jobs app that matches young people in Glasgow to work, training and volunteering. Led the team that built it for web, iOS and Android.
+
+Built with React Native, Expo, Supabase
+
+### [Bendit](https://www.linkedin.com/company/benditapp/)
+
+Freelance: 10k users at its peak
+
+A football networking app where players, coaches and clubs find and message each other. Built it at Calypso Tech, then directly for the founder.
+
+Built with React Native, Expo, Firebase, Stripe
+
+### [Neurodapt](https://loopsio.com/case-studies/neurodapt)
+
+Loopsio: £80k raised by the client
+
+A phone app paired with a smartwatch that helps neurodivergent children follow daily routines. The client demoed it to win Scottish EDGE.
+
+Built with React Native
+
+### [Finwise](https://loopsio.com/case-studies/finwise)
+
+Loopsio: Delivered in 16 weeks
+
+A game that teaches money skills. It adapts budgeting and debt choices to the player and tracks their credit score.
+
+Built with React Native, Supabase
+
+### [BobbAI](https://loopsio.com/case-studies/bobb-ai)
+
+Loopsio: AI chatbot
+
+Helps entrepreneurs find funding, events and advice. Built the chatbot, which asks guided questions and returns structured answers.
+
+Built with OpenAI, AWS
+
+### [The Green Group](https://loopsio.com/case-studies/the-green-group)
+
+Loopsio: RFID linen tracking
+
+A hub that runs a commercial laundry: rotas, drivers, routes, payroll and stock, with tags that track linen as it moves.
+
+Built with React, TypeScript, Supabase
+
+### [MyEmploy](https://loopsio.com/case-studies/myemploy)
+
+Loopsio: 30 second loads made near-instant
+
+Gives jobseekers an employability score and shows advisers progress across their caseload. A University of Strathclyde spinout.
+
+Built with Django, React, PostgreSQL
+
+### [JustPass](https://loopsio.com/case-studies/justpass-digital-loyalty-wallet-integration)
+
+Loopsio: Delivered in 10 weeks
+
+Lets businesses design loyalty cards that customers keep in Apple Wallet and Google Wallet, with no code.
+
+Built with Firebase, MongoDB
+
+### [Aqueduct](https://loopsio.com/case-studies/aqueduct)
+
+Loopsio: AI search
+
+Matches industry enquiries to university researchers through a chat widget that searches their published work.
+
+Built with OpenAI
+
+## Work
+
+### [Technical Project Manager, Loopsio](https://loopsio.com/)
+
+October 2023 - Present, Glasgow, UK
+- Project lead on 20+ client products, with up to 7 live at once. Freelance until January 2026, full-time since February 2026.
+- Look after client relationships from start to finish: gathering requirements, mapping user journeys, planning milestones and keeping clients updated through to launch. Clients behind yattle, JustPass and BobbAI came back for more work.
+- Lead teams of 2 to 6 developers. Hire, onboard and mentor them, and review their pull requests.
+- Led the team that built yattle, a jobs app for young people that reached 100k installs across iOS and Android in just over a year.
+- Delivered the Neurodapt companion app, which the client demoed to win Scottish EDGE and raise £80k.
+- Delivered Finwise, a finance game for iOS and Android, in 16 weeks.
+- Lead engineer for outside penetration tests on 2 client products, with every finding fixed before release.
+
+### [Freelance Software Engineer, Bendit](https://www.linkedin.com/company/benditapp/)
+
+January 2025 - December 2025, Glasgow, UK
+- Developed a football networking app where players, coaches and clubs find and message each other. It reached 10k users at its peak.
+- Started on it at Calypso Tech in 2024, then carried on working directly for the founder.
+- Built across the whole product: sign-up, feed, image and video uploads, chat, notifications, player rankings and paid subscriptions, in English, Spanish and Catalan.
+
+### [Web and Mobile Developer, Calypso Tech](https://www.calypsotech.dev/)
+
+February 2024 - January 2025, Glasgow, UK
+- Built the matching algorithm for Spyce, a dating app for iOS and Android. It ranks matches by preferences and location.
+- Built real-time chat for Bond, a React and Firebase web app.
+- Gave clients and management accurate estimates, which helped raise company profit by 20% through better planning.
+
+### [Associate Software Engineer, Zemoso Technologies](https://www.zemosolabs.com/)
+
+February 2021 - August 2022, Hyderabad, India
+- Cut API calls by 90% by building bulk changes through Excel upload in Java and Spring Boot.
+- Cut development time by 30% by designing and building a UI component library.
+
+## Also
+
+### [Data Engineer, Scottish Curling](https://www.scottishcurling.org/)
+
+Started February 2024, Glasgow, UK
+- Worked with the CEO to build an executive dashboard in Looker Studio, with automated data pipelines in Python.
+
+### [Coding Tutor, Code Cadets](https://www.codecadets.co.uk/)
+
+Oct 2023 - Present, Glasgow, United Kingdom
+- Tutoring kids aged 7 - 14 how to code in Scratch, HTML and Python.
+
+## Education
+
+### [MSc in Data Science, University of Glasgow](https://www.gla.ac.uk/)
+
+2022 - 2023
+- Courseworks include Natural Language Procession, Big Data, Machine Learning and AI, Data Visualization, Deep Learning, etc.
+- Actively engaged as the Social Media Manager of the Indian National Students Association, fostering a diverse and inclusive campus community.
+- Dissertation Topic: Extracting the genotype of Bio-Samples from public bioinformatics database with biomedical named entity recognition
+
+### [B.Tech. in Computer Science Engineering, GITAM University, Hyderabad](https://www.gitam.edu/)
+
+2017 - 2021
+- I have studied basic software engineering subjects like DS, Algorithms, DBMS, OS, AI etc.
+- Core member of Innovation Center (A technical student body) for 2 years.
+- Organized various events and participated in various coding competitions.
+
+## Contact
+
+Have a product to build, or a project that needs someone to run it? Email me at dhruvk090@gmail.com or connect with me on LinkedIn.
+- [LinkedIn](https://www.linkedin.com/in/dhruvkumarpatwari/)
+- [Gmail](mailto:dhruvk090@gmail.com)
+- [Github](https://github.com/dhruvkp090)
+- [Medium](https://dhruvk090.medium.com/)
+- [Facebook](https://www.facebook.com/dhruv.patwari.9/)
+- [Instagram](https://www.instagram.com/dhruv_patwari/)
+
+## Pages
+- [Home](https://dhruvkp090.github.io/)
+- [Projects](https://dhruvkp090.github.io/projects)
+- [Experience](https://dhruvkp090.github.io/experience)
+- [Education](https://dhruvkp090.github.io/education)
+- [Contact Me](https://dhruvkp090.github.io/contact)
