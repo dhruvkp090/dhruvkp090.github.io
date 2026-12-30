@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/static/css/main.0f61ddbd.chunk.css",
-    "main.js": "/static/js/main.fabf7e94.chunk.js",
-    "main.js.map": "/static/js/main.fabf7e94.chunk.js.map",
+    "main.css": "/static/css/main.f182d858.chunk.css",
+    "main.js": "/static/js/main.f906511b.chunk.js",
+    "main.js.map": "/static/js/main.f906511b.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.0403a33d.js",
     "runtime-main.js.map": "/static/js/runtime-main.0403a33d.js.map",
-    "static/js/2.ccf22788.chunk.js": "/static/js/2.ccf22788.chunk.js",
-    "static/js/2.ccf22788.chunk.js.map": "/static/js/2.ccf22788.chunk.js.map",
+    "static/js/2.8e512494.chunk.js": "/static/js/2.8e512494.chunk.js",
+    "static/js/2.8e512494.chunk.js.map": "/static/js/2.8e512494.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.7dc849af24116f66ac8faa060774ec10.js": "/precache-manifest.7dc849af24116f66ac8faa060774ec10.js",
+    "precache-manifest.1770819ffc9dc76645841775668b47f2.js": "/precache-manifest.1770819ffc9dc76645841775668b47f2.js",
     "service-worker.js": "/service-worker.js",
-    "static/css/main.0f61ddbd.chunk.css.map": "/static/css/main.0f61ddbd.chunk.css.map",
+    "static/css/main.f182d858.chunk.css.map": "/static/css/main.f182d858.chunk.css.map",
     "static/media/5ebbfdf1d49d55c15100f1cb_zemoso_logo256.png": "/static/media/5ebbfdf1d49d55c15100f1cb_zemoso_logo256.636379bd.png",
     "static/media/index.css": "/static/media/Montserrat-Regular.ee653992.ttf",
     "static/media/GITAM-logo.jpg": "/static/media/GITAM-logo.194c3e0f.jpg",
@@ -62,8 +62,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.0403a33d.js",
-    "static/js/2.ccf22788.chunk.js",
-    "static/css/main.0f61ddbd.chunk.css",
-    "static/js/main.fabf7e94.chunk.js"
+    "static/js/2.8e512494.chunk.js",
+    "static/css/main.f182d858.chunk.css",
+    "static/js/main.f906511b.chunk.js"
   ]
 }
